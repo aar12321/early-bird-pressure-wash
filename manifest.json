@@ -1,0 +1,37 @@
+{
+  "business": "Early Bird Pressure Wash",
+  "vertical": "services",
+  "category": "Pressure washing",
+  "city": "Cleveland OH",
+  "slug": "early-bird-pressure-wash",
+  "art_direction": "Forest green + sun gold for outdoor/home services",
+  "theme_key": "forest-sun",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#142018",
+    "paper": "#F5F8F4",
+    "accent": "#2F8F4E",
+    "secondary": "#E8A317"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(440) 759-5134",
+    "address": "4131 West 48th St, Cleveland OH 44144",
+    "email": "WhosDirty4@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
